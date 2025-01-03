@@ -2,4 +2,10 @@
 
 * MDM applies data integration, reconciliation, enrichment, quality, and governance to create master records.
 
+* Reference data is a subset of master data. Some examples of [reference data](https://www.informatica.com/products/master-data-management/reference-360.html) are:
+  * Latitude and longitude
+  * Zip codes and area codes
+  * Three-letter airport codes used by airlines
+  * Healthcare codes (for example, ICD-10) used between organizations to understand the care provided
+
 
