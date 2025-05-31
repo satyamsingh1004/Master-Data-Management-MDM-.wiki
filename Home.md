@@ -19,4 +19,7 @@
   * Three-letter airport codes used by airlines
   * Healthcare codes (for example, ICD-10) used between organizations to understand the care provided
 
+### Pros
+* MDM helps avoid data-related problems such as duplicate records, inconsistencies, and incorrect information.
+
 
