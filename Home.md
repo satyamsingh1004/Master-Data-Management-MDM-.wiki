@@ -1,5 +1,6 @@
 * MDM is the process of collecting, consolidating, and maintaining consistent and accurate data from various sources within a company to create a 
-  single authoritative source for master data.
+  single authoritative source for master data.  This data is typically non-transactional and describes the key entities of a company, such as 
+  customers, products, suppliers, and employees.
 
 * the essence of the master data management (MDM): envisioning how to organize an enterprise view of the organization's key business information objects and to govern their quality, use, and synchronization
 
